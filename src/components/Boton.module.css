@@ -1,0 +1,39 @@
+/* --- Botones --- */
+.botones-container {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+.btn {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+  border: none;
+}
+
+.btn-primario {
+  background: var(--accent);
+  color: white;
+}
+
+.btn-primario:hover {
+  background: #6b59e8;
+}
+
+.btn-secundario {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+.btn-secundario:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

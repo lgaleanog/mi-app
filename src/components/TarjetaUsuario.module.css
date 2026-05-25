@@ -1,0 +1,42 @@
+
+.tarjeta {
+  background: #1a1a24;
+  border-radius: 20px;
+  padding: 2rem;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+
+  /* El border-color lo pondremos dinámico desde JSX */
+  border: 2px solid;
+
+  transition: transform 0.2s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+}
+
+.nombre {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #f0effe;
+}
+
+.rol {
+  font-size: 0.85rem;
+  font-weight: 500;
+  /* El color del rol lo pasaremos dinámico según el área */
+  /* Se aplicará via inline style desde JSX */
+}
+
+.badge {
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.25rem 0.8rem;
+  border-radius: 99px;
+  margin-top: 0.25rem;
+}

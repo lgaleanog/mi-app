@@ -1,0 +1,41 @@
+body{
+    background-color: #fff;
+}
+.card {
+  background: linear-gradient(135deg, #66cbea 0%, #4ba252 100%);
+  padding: 2rem;
+  border-radius: 15px;
+  color: rgb(237, 252, 255);
+  text-align: center;
+  margin: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  width: 250px;
+  transition: transform 0.3s ease;
+}
+
+.card h1{
+    font-size: 2.5rem;
+    margin-bottom: 18px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.green {
+  background-color: #87ef38;
+  color: #000;
+}
+
+.red {
+  background-color: #eb1f41;
+  color: #fff;
+}

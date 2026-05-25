@@ -1,0 +1,52 @@
+.contenedor {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  gap: 4px;
+}
+
+.campo label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.campo input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.campo input:focus {
+  border-color: #534ab7;
+}
+
+.error {
+  font-size: 0.8rem;
+  color: #e24b4a;
+}
+
+button {
+  width: 100%;
+  padding: 0.6rem;
+  background: #534ab7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3c3489;
+}
